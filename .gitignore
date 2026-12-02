@@ -1,0 +1,22 @@
+# Visual Studio and user settings
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Builds and test artifacts
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.nupkg
+*.snupkg
+
+# Local database files and configuration
+*.mdf
+*.ldf
+*.ndf
+*.bak
+.env
+.env.*
+!.env.example
